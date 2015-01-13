@@ -8,3 +8,6 @@ When starting the program the user will be presented the check in screen and wil
 
 ***
 ###Deviations
+There are quite a few deviations that can occur in a program like this and i won be able to cover them all.
+* There is a risk that the user will type the wrong type of data in to the forms in the program and this will be handled by checking the data before it is sent on to the backend systems.
+* i am doing to be using files as a replacement for databases so there is a possibility that the file might be removed or otherwise compromised and that will create serious crashes unless handled properly by the program.  this will have to be dome by some exception throwing and catching in combination with error  messages to inform the user of the problem.
