@@ -1,5 +1,7 @@
 # Welcome to the Surdegshotel wiki!
 
+###Problem / Introduction
+se 
 ***
 ###Description
 This application will be used to keep track of the doughs. the application will also print bills and inform the staff of what doughs are to be feeded at a specific date.
