@@ -1,0 +1,1 @@
+This Project is about creating the softwere for a hotel for sourdoughs. the idea is that people keeping sourdoughs in there home can leave there sourdoughs at a hotel too be mended if the sourdoughs owner have to go away.
