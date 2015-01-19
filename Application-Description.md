@@ -14,4 +14,4 @@ There are quite a few deviations that can occur in a program like this and i won
 
 ***
 ### Mockups
-![statistics](C:/Users/Erik/Pictures/temp/Wireframe2.png)
+![statistics](https://www.dropbox.com/s/b6tju682zlbna37/Wireframe2.png?dl=0)
