@@ -16,3 +16,4 @@ for visual designs see [Mockups]((fix))
 ###Analysis and Design
 Here follows a summery of class diagrams and other technical designs:
 
+[Analysis and Design](https://github.com/itgsod-erik-ivares/Surdegshotel/wiki/Analysis-and-Design)
