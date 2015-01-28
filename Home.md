@@ -11,3 +11,8 @@ for full description see [Application Description](https://github.com/itgsod-eri
 ***
 ###Design
 for visual designs see [Mockups]((fix))
+
+***
+###Analysis and Design
+Here follows a summery of class diagrams and other technical designs:
+
